@@ -14,17 +14,17 @@
     <tags>DevExpress, eXpand, XAF, eXpressApp</tags>
     <projectUrl>http://www.expandframework.com/#Reports</projectUrl>
     <dependencies>
-      <dependency id="eXpandLib" version="26.1.701.0" />
-      <dependency id="eXpandReports" version="26.1.701.0" />
-      <dependency id="Microsoft.CodeAnalysis" version="5.0.0" />
-      <dependency id="Microsoft.CodeAnalysis.CSharp" version="5.0.0" />
-      <dependency id="Microsoft.Extensions.Configuration.Abstractions" version="10.0.1" />
-      <dependency id="Microsoft.Extensions.DependencyInjection.Abstractions" version="10.0.1" />
-      <dependency id="Microsoft.Extensions.Diagnostics.Abstractions" version="10.0.1" />
-      <dependency id="Microsoft.Extensions.FileProviders.Abstractions" version="10.0.1" />
-      <dependency id="Microsoft.Extensions.Logging.Abstractions" version="10.0.1" />
-      <dependency id="Microsoft.Extensions.Options" version="10.0.1" />
-      <dependency id="Microsoft.Extensions.Primitives" version="10.0.1" />
+      <dependency id="eXpandLib" version="26.2.300.0" />
+      <dependency id="eXpandReports" version="26.2.300.0" />
+      <dependency id="Microsoft.CodeAnalysis" version="5.6.0" />
+      <dependency id="Microsoft.CodeAnalysis.CSharp" version="5.6.0" />
+      <dependency id="Microsoft.Extensions.Configuration.Abstractions" version="10.0.16" />
+      <dependency id="Microsoft.Extensions.DependencyInjection.Abstractions" version="10.0.16" />
+      <dependency id="Microsoft.Extensions.Diagnostics.Abstractions" version="10.0.16" />
+      <dependency id="Microsoft.Extensions.FileProviders.Abstractions" version="10.0.16" />
+      <dependency id="Microsoft.Extensions.Logging.Abstractions" version="10.0.16" />
+      <dependency id="Microsoft.Extensions.Options" version="10.0.16" />
+      <dependency id="Microsoft.Extensions.Primitives" version="10.0.16" />
       <dependency id="System.ValueTuple" version="4.6.1" />
     </dependencies>
   </metadata>
